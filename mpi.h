@@ -345,7 +345,7 @@ enum {
     MPI_DISTRIBUTE_NONE                = 16,
     MPI_DISTRIBUTE_BLOCK               = 17,
     MPI_DISTRIBUTE_CYCLIC              = 18,
-    MPI_DISTRIBUTE_DFLT_DARG           = 19,
+    MPI_DISTRIBUTE_DFLT_DARG           = -5,
 
     /* Datatype Decoding Combiners */
     MPI_COMBINER_NAMED                 = 101,
