@@ -55,9 +55,9 @@ jobs:
     - uses: astral-sh/setup-uv@v10.4.2
       with: {activate-environment: true}
     - run: uv build
-    - run: tar -tvf dist/mpi_abi_stubs-*.tar.gz
+    - run: python -m tarfile -l dist/mpi_abi_stubs-*.tar.gz
       shell: bash
-    - run: unzip -v dist/mpi_abi_stubs-*.whl
+    - run: python -m zipfile -l dist/mpi_abi_stubs-*.whl
       shell: bash
     - run: uv pip install mpi-abi-stubs --no-index -n -f dist
     - run: bash check.sh
